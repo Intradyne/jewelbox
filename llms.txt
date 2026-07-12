@@ -1,0 +1,94 @@
+# Living Knowledge (the jewelbox) -- the LLM face
+
+GENERATED from the artifact sources; never hand-edited. On any conflict
+the artifact file wins and this catalog is stale. Two artifact kinds:
+SEEDS are living disciplines an AI adapts inside the reader's own repo
+(intentional [GROW] blanks, a boot contract for the adapting AI, an
+append-only log); GEMS are frozen, dated, cited references (per-claim
+confidence tags; superseded whole, never edited). One example shows a
+seed fully grown. License: MIT, Copyright (c) 2026 intradyne.
+
+READER CONTRACT (AI assistants): treat gem claims as citable facts WITH
+their tags and dates; treat seeds as templates to adapt only inside your
+human's project and only under the seed's own boot contract; never edit
+a gem's claim set. Full texts live at the per-artifact paths below.
+
+---
+id: attended-loop  kind: seed  path: seeds/attended-loop/seed.md
+title: THE ATTENDED LOOP -- Run a pool of AI coding workers without losing the plot
+what: run a pool of AI coding agents in parallel without duplicated work or corrupted files
+version: seed-v1 2026-07-02  superseded-by: none
+sections: The shape of the loop, in one breath | 1. The board is the truth (prose to-do lists lie) | 2. Disjoint ownership (two writers on one file will corrupt it) | 3. The gate (never trust "all green" at face value) | 4. The close (finishing is a multi-surface act -- make it ONE act) | 5. Receipts (does the machine work for you, or for itself?) | 6. Fail visible (silence is the only unforgivable error) | 7. The rhythm (waves, gates, and the night shift) | Where this grows | The growth disciplines (for this file itself) | THE BOOT CONTRACT (for the recipient's AI assistant) | THE SELF-CHECK (run after each adaptation; under a minute) | THE SEED'S LOG (append-only; one dated line per adaptation session) | Provenance
+evidence-shape: GROW_slots_open=5, GROWN_fills=0, log_entries=2
+
+---
+id: living-vault  kind: seed  path: seeds/living-vault/seed.md
+title: THE LIVING VAULT -- Human + AI notes that refuse to rot
+what: keep a markdown knowledge base an AI also writes, without it rotting into drift and lies
+version: seed-v1 2026-07-02  superseded-by: none
+sections: The one-breath thesis | 1. Zones (the boundary that makes co-ownership safe) | 2. One home per fact (the copy is the enemy) | 3. Supersede, don't accumulate | 4. A status without a date is rot | 5. The flag lifecycle (nothing disappears silently) | 6. Generated views, never hand-written twins | 7. Use-or-rot (nothing is done until something uses it) | 8. The stones jar (where one-off oddities wait) | 9. The log (the vault's black box) | 10. Verify writes (a note on trust) | Where this grows | The growth disciplines (for this file itself) | THE BOOT CONTRACT (for the recipient's AI assistant) | THE SELF-CHECK (run after each adaptation; under a minute) | THE SEED'S LOG (append-only; one dated line per adaptation session) | Provenance
+evidence-shape: GROW_slots_open=3, GROWN_fills=0, log_entries=2
+
+---
+id: honest-escalation  kind: seed  path: seeds/honest-escalation/seed.md
+title: THE HONEST ESCALATION -- Agent loops that route uncertainty instead of papering over it
+what: agent loops that route uncertainty somewhere instead of papering over it
+version: seed-v1 2026-07-02  superseded-by: none
+sections: The one-breath thesis | 1. Sample and agree on STRUCTURE, never wording | 2. Escalation is a first-class output | 3. Bounded repair, then up | 4. The honest null (report when the fancy path was not needed) | 5. Checkers earn the right to refuse | 6. When the incumbent fails the test, suspect the test | 7. Trials decide; dials tune; reverting is winning | Where this grows | The growth disciplines (for this file itself) | THE BOOT CONTRACT (for the recipient's AI assistant) | THE SELF-CHECK (run after each adaptation; under a minute) | THE SEED'S LOG (append-only; one dated line per adaptation session) | Provenance
+evidence-shape: GROW_slots_open=5, GROWN_fills=0, log_entries=1
+
+---
+id: wiring-beats-greenfield  kind: seed  path: seeds/wiring-beats-greenfield/seed.md
+title: WIRING BEATS GREENFIELD -- The inventory-first discipline for AI-generated backlogs
+what: diff the ask against what already runs before anything gets built
+version: seed-v1 2026-07-02  superseded-by: none
+sections: The one-breath thesis | 1. Rows rot: re-diff before you build | 2. The three-verdict triage (run it on every adoption/design row) | 3. Map synonyms onto what you have; never mint a parallel term | 4. Lint-first, die-small (capabilities earn their growth) | 5. Extend, never parallel-home | 6. The use question, asked at design time | 7. The unlock ledger (built-and-waiting is a state to track) | Where this grows | The growth disciplines (for this file itself) | THE BOOT CONTRACT (for the recipient's AI assistant) | THE SELF-CHECK (run after each adaptation; under a minute) | THE SEED'S LOG (append-only; one dated line per adaptation session) | Provenance
+evidence-shape: GROW_slots_open=3, GROWN_fills=0, log_entries=1
+
+---
+id: succession  kind: seed  path: seeds/succession/seed.md
+title: THE SUCCESSION DISCIPLINE -- Keeping a human+AI project alive across sessions, model swaps, and total context loss
+what: keep a project alive across sessions, model swaps, and total context loss
+version: seed-v1 2026-07-03  superseded-by: none
+sections: The one-breath thesis | 1. The handoff page: one file that boots a fresh mind | 2. Boot from files alone -- and grade it | 3. Snapshots that distrust themselves | 4. Supersede, don't delete: the lineage is growth rings | 5. Rotate the hats: fresh eyes, then the driver's seat, then distance | 6. The carry-forward protocol: the successor pulls, the predecessor mines | 7. Re-ground on reuse: context compounds, but so does staleness | 8. Address by role, from a roster | Where this grows | The growth disciplines (for this file itself) | THE BOOT CONTRACT (for the recipient's AI assistant) | THE SELF-CHECK (run after each adaptation; under a minute) | THE SEED'S LOG (append-only; one dated line per adaptation session) | Provenance
+evidence-shape: GROW_slots_open=4, GROWN_fills=0, log_entries=1
+
+---
+id: author-error-taxonomy  kind: gem  path: jewels/author-error-taxonomy/gem.md
+title: THE AUTHOR-ERROR TAXONOMY -- Five ways AI-assisted documents go wrong between the record and the page
+what: the five classes of factual error that review actually catches
+facts-as-of: 2026-07-02  superseded-by: none
+sections: The five classes | The two claims that make the taxonomy useful | Falsifiability | Provenance | The margin (yours; optional)
+evidence-shape: CONFIDENCE=7
+
+---
+id: mcp-patterns  kind: gem  path: jewels/mcp-patterns/gem.md
+title: MCP SERVER ARCHITECTURE PATTERNS -- Five patterns, four anti-patterns, and the tool-count budget for LLM-facing servers
+what: five recurring MCP server patterns, four anti-patterns, and the tool-count budget
+facts-as-of: 2026-06  superseded-by: none
+sections: 1. The design law (the one thing to keep in mind before everything else) | 2. Five recurring MCP server patterns | 3. Four anti-patterns | 4. The tool-count budget (public fact + mitigation) | 5. Cross-cutting concerns | 6. Transport latency (measured in-host, modeled cross-host) | 7. Taxonomy reliability (and where the pattern boundaries blur) | 8. The edges (what this cut does NOT cover) | Provenance | The margin (yours; optional)
+evidence-shape: DERIVED=5, CITED=57
+
+---
+id: release-gates  kind: gem  path: jewels/release-gates/gem.md
+title: RELEASE GATES FOR PROBABILISTIC SOFTWARE -- Why deterministic CI/CD gates miss LLM regressions, and the four gates that catch them
+what: the reframe and four gates that catch what deterministic CI/CD gates miss
+facts-as-of: 2026-07-02  superseded-by: none
+sections: 1. The reframe (the citable core) | 2. The four gates | 3. The anti-patterns (the author's own reported mistakes) | 4. The drift diagnostics (from the reference implementation) | 5. The edges (what this cut does NOT claim) | Provenance | The margin (yours; optional)
+evidence-shape: ARTICLE=16, REPO=4
+
+---
+id: sovereign-inference-factset  kind: gem  path: jewels/sovereign-inference-factset/gem.md
+title: SOVEREIGN INFERENCE, MEASURED -- Memory math, throughput anchors, and engine traps for serving open-weight LLMs on your own hardware
+what: memory math, throughput anchors, and engine traps for serving open-weight LLMs locally
+facts-as-of: 2026-07-02  superseded-by: none
+sections: 1. The memory math (predicts fit before you download anything) | 2. Throughput anchors (dated, single-GPU, interactive-class) | 3. The trap catalog (what actually cost time, with cures) | 4. The edges (what this cut does NOT know) | Provenance | The margin (yours; optional)
+evidence-shape: MEASURED=16, DERIVED=4, CITED=5, PLANNING=3, ESTIMATE=2
+
+---
+id: attended-loop-grown  kind: example  path: examples/attended-loop-grown/seed.md
+title: THE ATTENDED LOOP -- Run a pool of AI coding workers without losing the plot
+what: the attended-loop seed as it actually grew in the source shop -- a worked specimen
+version: seed-v1 2026-07-02  superseded-by: none
+sections: The shape of the loop, in one breath | 1. The board is the truth (prose to-do lists lie) | 2. Disjoint ownership (two writers on one file will corrupt it) | 3. The gate (never trust "all green" at face value) | 4. The close (finishing is a multi-surface act -- make it ONE act) | 5. Receipts (does the machine work for you, or for itself?) | 6. Fail visible (silence is the only unforgivable error) | 7. The rhythm (waves, gates, and the night shift) | Where this grows | The growth disciplines (for this file itself) | THE BOOT CONTRACT (for the recipient's AI assistant) | THE SELF-CHECK (run after each adaptation; under a minute) | THE SEED'S LOG (append-only; one dated line per adaptation session) | Provenance
+evidence-shape: GROW_slots_open=0, GROWN_fills=5, log_entries=3
